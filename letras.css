@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap');
+.links h1 { font-family: 'UnifrakturMaguntia'; text-align: center; font-size: xx-large; color: white; text-shadow: 2px 2px #91cbd2; }
+
+
+.links{
+    background: white;
+    color: powderblue;
+    padding: 2px 7px;
+    box-shadow: 0 0 5px white, 0 0 10px white;
+    border-radius: 8px;
+}
+
+.links h1{
+    background: white;
+    color: powderblue;
+    border-radius: 8px;
+    padding: 2px 7px;
+    box-shadow: 0 0 10px white, 0 0 5px white;
+    margin: 0;
+    text-shadow: 1px 1px black;
+}
+
+.links a {
+    color: powderblue;
+}
